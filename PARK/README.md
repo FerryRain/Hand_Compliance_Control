@@ -12,14 +12,16 @@ PARK 用主动触觉探索物体表面。全局规划依据表面不确定度和
 | PalmReach-6 | 53.68% | 69.30% | 84.68% | 88.86% |
 | AUDE | 38.67% | 55.15% | 55.06% | 69.89% |
 
-[逐物体评分](scores.csv) · [试验与源码校验清单](release.json) · [数据归档校验值](archives.json)
+[逐物体评分](scores.csv) · [10 场 PARK 正式试验的原始数据](https://huggingface.co/datasets/FerryZh/full-hand-active/tree/PARK/park/formal) · [试验与源码校验清单](release.json) · [数据归档校验值](archives.json)
+
+补充数据包括梨的新种子、午餐肉罐的单次探索，以及斯坦福兔上的复触实验。兔子使用同一初态对比两次 600 秒运行，分别在 240 秒和 600 秒计分。[数据索引](experiments.md) · [兔子代码使用说明](bunny/README.md)
 
 ## 下载与核验
 
-在 Python 3.10 或更高版本中，下载同名的 PARK 代码与数据。下面的命令还原正式试验、冻结模型和原生输入，并逐项核对 SHA-256。[GitHub Release](https://github.com/FerryRain/Hand_Compliance_Control/releases/tag/PARK) · [Hugging Face 数据](https://huggingface.co/datasets/FerryZh/full-hand-active/tree/PARK/park)
+从 GitHub 的 `main` 获取源码，从 Hugging Face 的 `PARK` 数据标签还原正式试验、冻结模型和仿真输入。用 Python 3.10 或更高版本核对 100 Hz 原生记录、重建和源码的 SHA-256。[Hugging Face 正式数据](https://huggingface.co/datasets/FerryZh/full-hand-active/tree/PARK/park)
 
 ```bash
-git clone --branch PARK --depth 1 https://github.com/FerryRain/Hand_Compliance_Control.git
+git clone --branch main --depth 1 https://github.com/FerryRain/Hand_Compliance_Control.git
 cd Hand_Compliance_Control
 hf download FerryZh/full-hand-active --repo-type dataset --revision PARK --include "park/inputs/*" "park/formal/*" --local-dir park-download
 python -m PARK.prepare --data park-download/park

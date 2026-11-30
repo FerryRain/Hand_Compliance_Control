@@ -57,11 +57,15 @@ def restore(bundle, root):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--data", required=True, type=Path, help="Downloaded park directory containing inputs/ and formal/.")
-    parser.add_argument("--comparisons", action="store_true", help="Also restore both sets of matched baseline records.")
+    subset = parser.add_mutually_exclusive_group()
+    subset.add_argument("--comparisons", action="store_true", help="Also restore both sets of matched baseline records.")
+    subset.add_argument("--inputs-only", action="store_true", help="Restore the models and simulator inputs for a main checkout with recorded trials.")
     args = parser.parse_args()
     root = HERE.parent.resolve()
     index = json.loads((HERE / "archives.json").read_bytes())
     records = [r for r in index["archives"] if r["group"] != "comparison" or args.comparisons]
+    if args.inputs_only:
+        records = [r for r in records if r["group"] in ("models", "runtime")]
     sources = [(args.data / r["path"], r) for r in records]
     for archive, record in sources:
         with archive.open("rb") as stream:
