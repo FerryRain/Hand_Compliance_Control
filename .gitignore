@@ -56,3 +56,11 @@ backups/
 /PARK/bunny/recorded/
 /outputs/active-3-paired/
 /i04_experiment_repo/
+
+# Local SWIFT downloads, recorded trials and regenerated figures.
+/swift-download/
+/.tmp/acitive-02-aude-upstream/
+/outputs/aude-leap-motion-clock/
+/outputs/aude-leap-reproduction/
+/outputs/park-khadivar-4x5/
+/output/pdf/

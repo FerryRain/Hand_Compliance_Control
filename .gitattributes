@@ -53,3 +53,7 @@ mcc_finger_compliance_control/assets/true_fingertip_contact_v1/** text eol=lf
 /finger_policy/scripts/single_finger_dp.py text eol=crlf
 /mcc_finger_compliance_control/scripts/dp_chunk_scheduler.py text eol=crlf
 /finger_policy/checkpoints/manifest.json text eol=crlf
+
+# Preserve acquisition receipts and table bytes on all platforms.
+/data/swift/** -text
+/aude_leap_reproduction/** -text

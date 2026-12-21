@@ -1,0 +1,274 @@
+{
+  "budget_motion_s": 240,
+  "protocol": "AUDE and PARK share the LEAP fixture, initial state and signed surface scorer. Each object uses its archived 240 s PARK trial.",
+  "clock": "Physics execution only. Last-scored time is the final acquired 100 Hz tick through the 240 s window.",
+  "groups": {
+    "aude_last": "Last available AUDE mesh under the budget. Three meshes were produced before 240 s due to source retry termination.",
+    "park_same_time": "PARK mesh at the last observed AUDE tick for the same object.",
+    "park_240s": "PARK mesh at 240.00 s for that object."
+  },
+  "aggregation": "Unweighted per-object arithmetic mean, F@5 computed per mesh then averaged. Score fractions are in [0,1].",
+  "metric_definitions": {
+    "f5": "F score at 5 mm",
+    "precision5": "Fraction of reconstructed surface samples within 5 mm of the reference",
+    "recall5": "Fraction of reference samples within 5 mm of the reconstructed surface",
+    "mean_surface_error_mm": "Symmetric mean nearest-neighbor distance (mm)",
+    "chamfer_mm2": "Sum of both mean squared nearest-neighbor distances (mm squared)",
+    "c25": "Measured contact coverage within 25 mm geodesic distance; separate from mesh reconstruction quality."
+  },
+  "metric_impl": "Module.i04_geometric_traversal.fingertip_surface_report",
+  "metric_file_sha256": "8b2b20ad6d01e3ea8d1824d7b2b3fda35cf09ffce203d6143ddef9eb85f70687",
+  "objects": [
+    {
+      "object": "cracker",
+      "seed": 20261122,
+      "aude_physics_end_s": 240.0,
+      "last_scored_s": 240.0,
+      "aude_end_reason": "budget",
+      "aude_trace_sha256": "e447495263c4bf03ce8a7d09e062bb59d976261329158355a8f52f216f6371df",
+      "park_trace_sha256": "7f9489f3cf8ab2d82a28e0887639b069c89c6930f5186c6f421b639d8ecd0891",
+      "aude_last": {
+        "f5": 0.6471866917761668,
+        "precision5": 0.91046,
+        "recall5": 0.50202,
+        "mean_surface_error_mm": 14.999364092532312,
+        "chamfer_mm2": 2223.816812901396,
+        "c25": 0.4907824347149276,
+        "mesh_sha256": "6b20c6d09c75fac9567e357eeac3f99b29fdbb211f9e5e0b1be21a4c9a847f2b",
+        "mesh": "outputs/aude-leap-motion-clock/scores/240s/cracker/aude/signed-tick-24000.ply"
+      },
+      "park_same_time": {
+        "f5": 0.7103453876471295,
+        "precision5": 0.91746,
+        "recall5": 0.57952,
+        "mean_surface_error_mm": 7.493642528206356,
+        "chamfer_mm2": 480.5008813285051,
+        "c25": 0.6106400100076342,
+        "mesh_sha256": "700576ead565601d489d0188d426c30a61db9f43b38f046eb749debbcb41373c",
+        "mesh": "outputs/aude-leap-motion-clock/scores/240s/cracker/park/signed-tick-24000.ply"
+      },
+      "park_240s": {
+        "f5": 0.7103453876471295,
+        "precision5": 0.91746,
+        "recall5": 0.57952,
+        "mean_surface_error_mm": 7.493642528206356,
+        "chamfer_mm2": 480.5008813285051,
+        "c25": 0.6106400100076342,
+        "mesh_sha256": "700576ead565601d489d0188d426c30a61db9f43b38f046eb749debbcb41373c",
+        "mesh": "outputs/PARK/trials/240s/cracker/seed-20261122/score/signed-240s.ply"
+      }
+    },
+    {
+      "object": "bleach",
+      "seed": 20261122,
+      "aude_physics_end_s": 240.0,
+      "last_scored_s": 240.0,
+      "aude_end_reason": "budget",
+      "aude_trace_sha256": "fc0a19520acd64b78d7bb4ece9a7bf3709d45e812c89dcb607858b3c34644b4b",
+      "park_trace_sha256": "27895e98f41682ad1dc40d41ca25557f5a3209b1f15571966eaa4d24f240c267",
+      "aude_last": {
+        "f5": 0.6438901137527331,
+        "precision5": 0.96114,
+        "recall5": 0.4841,
+        "mean_surface_error_mm": 13.501522489125756,
+        "chamfer_mm2": 1730.0558327585732,
+        "c25": 0.44902470437322023,
+        "mesh_sha256": "5f9a991b50e5c91e342cbfe85bf1ba53f64c42e7d6220c38846cacbcb6199642",
+        "mesh": "outputs/aude-leap-motion-clock/scores/240s/bleach/aude/signed-tick-24000.ply"
+      },
+      "park_same_time": {
+        "f5": 0.7913541590101677,
+        "precision5": 0.959,
+        "recall5": 0.6736,
+        "mean_surface_error_mm": 7.095479020891341,
+        "chamfer_mm2": 602.3744506976315,
+        "c25": 0.6822188556209802,
+        "mesh_sha256": "81afb8aa198c972b67fe3e7e4bedbfde8522a2855a4b48c9251653d30f06c9c2",
+        "mesh": "outputs/aude-leap-motion-clock/scores/240s/bleach/park/signed-tick-24000.ply"
+      },
+      "park_240s": {
+        "f5": 0.7913541590101677,
+        "precision5": 0.959,
+        "recall5": 0.6736,
+        "mean_surface_error_mm": 7.095479020891341,
+        "chamfer_mm2": 602.3744506976315,
+        "c25": 0.6822188556209802,
+        "mesh_sha256": "81afb8aa198c972b67fe3e7e4bedbfde8522a2855a4b48c9251653d30f06c9c2",
+        "mesh": "outputs/PARK/trials/240s/bleach/seed-20261122/score/signed-240s.ply"
+      }
+    },
+    {
+      "object": "coffee",
+      "seed": 20261122,
+      "aude_physics_end_s": 188.564,
+      "last_scored_s": 188.56,
+      "aude_end_reason": "source_retry_limit",
+      "aude_trace_sha256": "b796d6eaabe721e441ffb268c19f41889723caed6c3af2d5c4d30a4faea1911c",
+      "park_trace_sha256": "d3371c0490bd58c4cd5401d50e4d417e3905eaabcd7922ed601309d5605e05d8",
+      "aude_last": {
+        "f5": 0.5856561349994787,
+        "precision5": 0.91136,
+        "recall5": 0.43146,
+        "mean_surface_error_mm": 11.626048823474592,
+        "chamfer_mm2": 1012.0570162654593,
+        "c25": 0.3422700146970631,
+        "mesh_sha256": "9da97e2e24ec36cdf8819f3ff97fc3b705632a6ff0160353f367fe46860f7eec",
+        "mesh": "outputs/aude-leap-motion-clock/scores/240s/coffee/aude/signed-tick-18856.ply"
+      },
+      "park_same_time": {
+        "f5": 0.7031751880606623,
+        "precision5": 0.924,
+        "recall5": 0.56754,
+        "mean_surface_error_mm": 9.674258843702088,
+        "chamfer_mm2": 902.0854475863292,
+        "c25": 0.5601362219180887,
+        "mesh_sha256": "85cf1a1dc0f2f319bb1ce815dc47debc2ac5a6e7b3044a4b401a6f0c6cc64a8c",
+        "mesh": "outputs/aude-leap-motion-clock/scores/240s/coffee/park/signed-tick-18856.ply"
+      },
+      "park_240s": {
+        "f5": 0.7605416659894353,
+        "precision5": 0.93328,
+        "recall5": 0.64176,
+        "mean_surface_error_mm": 8.167392504900013,
+        "chamfer_mm2": 714.5394049622793,
+        "c25": 0.6393536530257627,
+        "mesh_sha256": "8c77e4283683c83443a940f2e12b9320a1b1a7ffdf0a74eba7955769e7cae7f3",
+        "mesh": "outputs/PARK/trials/240s/coffee/seed-20261122/score/signed-240s.ply"
+      }
+    },
+    {
+      "object": "mustard",
+      "seed": 20261122,
+      "aude_physics_end_s": 104.972,
+      "last_scored_s": 104.97,
+      "aude_end_reason": "source_retry_limit",
+      "aude_trace_sha256": "f6499c22152a0bb06f3d90aa0380117e385bf4dc4281ab2dc00d3914c169a476",
+      "park_trace_sha256": "9bbaa3f5e95d018e1dc6255171b98636810feae48562c36202692ff39799d2fa",
+      "aude_last": {
+        "f5": 0.490192189068687,
+        "precision5": 0.95296,
+        "recall5": 0.32996,
+        "mean_surface_error_mm": 26.036505964036582,
+        "chamfer_mm2": 5132.195410986765,
+        "c25": 0.312349659741191,
+        "mesh_sha256": "2f6032684bb16009736f539b205c37fc8ad34866b08b454bd74bae4cdf086291",
+        "mesh": "outputs/aude-leap-motion-clock/scores/240s/mustard/aude/signed-tick-10497.ply"
+      },
+      "park_same_time": {
+        "f5": 0.5041550643442495,
+        "precision5": 0.93916,
+        "recall5": 0.34456,
+        "mean_surface_error_mm": 29.15477471850616,
+        "chamfer_mm2": 6764.787877116549,
+        "c25": 0.35265604743596185,
+        "mesh_sha256": "24c191778fb280b176feba406bafcc9ea71c059ade8ad1d66ff69227ec1f09a1",
+        "mesh": "outputs/aude-leap-motion-clock/scores/240s/mustard/park/signed-tick-10497.ply"
+      },
+      "park_240s": {
+        "f5": 0.6756282614511987,
+        "precision5": 0.97934,
+        "recall5": 0.5157,
+        "mean_surface_error_mm": 22.63905240228443,
+        "chamfer_mm2": 5422.493171667646,
+        "c25": 0.5175295838260972,
+        "mesh_sha256": "44be02bd4628a21b83ab2ea4b3132cf3bd97dfdfa1f2d5fe5fe81c640d23035e",
+        "mesh": "outputs/PARK/trials/240s/mustard/seed-20261122/score/signed-240s.ply"
+      }
+    },
+    {
+      "object": "pear",
+      "seed": 20261120,
+      "aude_physics_end_s": 40.984,
+      "last_scored_s": 40.98,
+      "aude_end_reason": "source_retry_limit",
+      "aude_trace_sha256": "4bd80b6f483390677ed977db4abcf5fd3d6e21db3774e1315374dda65c8ec5cf",
+      "park_trace_sha256": "2d9a8e84cabbcd20248f8d3a100f7c2e73e0f9b89e1c6241255061df81124364",
+      "aude_last": {
+        "f5": 0.3545836160603504,
+        "precision5": 0.99312,
+        "recall5": 0.21582,
+        "mean_surface_error_mm": 23.010159963081357,
+        "chamfer_mm2": 3383.449874630121,
+        "c25": 0.1837158970297673,
+        "mesh_sha256": "2f323eeedb6b93efea15bd2c8145c460a386f9791ed948a10a784f8270900389",
+        "mesh": "outputs/aude-leap-motion-clock/scores/240s/pear/aude/signed-tick-4098.ply"
+      },
+      "park_same_time": {
+        "f5": 0.6128514943039117,
+        "precision5": 0.99942,
+        "recall5": 0.44192,
+        "mean_surface_error_mm": 18.721724073252158,
+        "chamfer_mm2": 3260.5441136463523,
+        "c25": 0.4116118831491588,
+        "mesh_sha256": "773d56a22b1b261a6576167b2fd15b5f7fc70aea2d97f6d0e3f0ceab0fea2493",
+        "mesh": "outputs/aude-leap-motion-clock/scores/240s/pear/park/signed-tick-4098.ply"
+      },
+      "park_240s": {
+        "f5": 0.9863478105549136,
+        "precision5": 0.99698,
+        "recall5": 0.97594,
+        "mean_surface_error_mm": 1.338109403510725,
+        "chamfer_mm2": 6.211538872945487,
+        "c25": 0.9682533245398347,
+        "mesh_sha256": "f0db5198fecd2d2d9e23760089dc0d2fbfe10f2fb8f4fa942889f58de54996fa",
+        "mesh": "outputs/PARK/trials/240s/pear/seed-20261120/score/signed-240s.ply"
+      }
+    }
+  ],
+  "both_completed_240_objects": [
+    "cracker",
+    "bleach"
+  ],
+  "both_completed_240_means": {
+    "aude_last": {
+      "f5": 0.64553840276445,
+      "precision5": 0.9358,
+      "recall5": 0.49306,
+      "mean_surface_error_mm": 14.250443290829034,
+      "chamfer_mm2": 1976.9363228299846,
+      "c25": 0.4699035695440739
+    },
+    "park_same_time": {
+      "f5": 0.7508497733286486,
+      "precision5": 0.93823,
+      "recall5": 0.62656,
+      "mean_surface_error_mm": 7.294560774548849,
+      "chamfer_mm2": 541.4376660130683,
+      "c25": 0.6464294328143072
+    },
+    "park_240s": {
+      "f5": 0.7508497733286486,
+      "precision5": 0.93823,
+      "recall5": 0.62656,
+      "mean_surface_error_mm": 7.294560774548849,
+      "chamfer_mm2": 541.4376660130683,
+      "c25": 0.6464294328143072
+    }
+  },
+  "all_five_available_means": {
+    "aude_last": {
+      "f5": 0.5443017491314832,
+      "precision5": 0.945808,
+      "recall5": 0.392672,
+      "mean_surface_error_mm": 17.83472026645012,
+      "chamfer_mm2": 2696.314989508463,
+      "c25": 0.35562854211123385
+    },
+    "park_same_time": {
+      "f5": 0.6643762586732241,
+      "precision5": 0.947808,
+      "recall5": 0.521428,
+      "mean_surface_error_mm": 14.427975836911621,
+      "chamfer_mm2": 2402.0585540750735,
+      "c25": 0.5234526036263647
+    },
+    "park_240s": {
+      "f5": 0.784843456930569,
+      "precision5": 0.957212,
+      "recall5": 0.677304,
+      "mean_surface_error_mm": 9.346735171958573,
+      "chamfer_mm2": 1445.2238895058015,
+      "c25": 0.6835990854040618
+    }
+  }
+}

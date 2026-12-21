@@ -1,0 +1,522 @@
+[
+  {
+    "object": "pear",
+    "physics_end_s": 40.984,
+    "reason": "source_retry_limit",
+    "decision": 40,
+    "plan_sha256": "7a9f2c740f01ee5f9ffd73c3694d0ed36f492767d38090dd639f1a86ac60709b",
+    "longest_previous_failed_streak": 7,
+    "attempts": 39,
+    "status_counts": {
+      "Inequality constraints incompatible": 15,
+      "More than 3*n iterations in LSQ subproblem": 19,
+      "Positive directional derivative for linesearch": 5
+    },
+    "first_attempt_distinct_targets": 4,
+    "last_attempt_distinct_targets": 1,
+    "attempts_with_overlapping_targets": 7,
+    "distinct_targets_by_attempt": [
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      3,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      3,
+      4,
+      3,
+      3,
+      3,
+      3,
+      1
+    ],
+    "last_projection_equal_minima_per_finger": [
+      8182,
+      8182,
+      8182,
+      8182
+    ],
+    "available_surface_points": 8182,
+    "final_projected_targets_mm": [
+      [
+        -45.625798404216766,
+        -22.140059620141983,
+        1.9101053476333618
+      ],
+      [
+        -45.625798404216766,
+        -22.140059620141983,
+        1.9101053476333618
+      ],
+      [
+        -45.625798404216766,
+        -22.140059620141983,
+        1.9101053476333618
+      ],
+      [
+        -45.625798404216766,
+        -22.140059620141983,
+        1.9101053476333618
+      ]
+    ],
+    "last_target_span_mm": 0.0,
+    "final_request_distance_from_observation_mm": [
+      149.76041864796312,
+      192.1035046370438,
+      277.8821179447002,
+      300.10251450455786
+    ],
+    "retry39_virtual_step_mm": 4.329670021199687e+18,
+    "ulp_at_final_projection_mm": [
+      512.0,
+      512.0,
+      512.0,
+      512.0
+    ],
+    "numerically_stable_nearest_would_change_digits": 4,
+    "stable_distinct_nearest": 4,
+    "first_equality_max": 254913.15111290573,
+    "first_inequality_max": 1498.8228439593254,
+    "final_quaternion_equality": 375.48499264673535,
+    "final_target_plus_slack_max_mm": 79292.24487029816,
+    "final_orientation_inequalities": [
+      0.2053443044845914,
+      1.2802899263524639,
+      -0.6587682756324966
+    ],
+    "positive_link_distance_constraints": 5,
+    "largest_link_clearance_shortfall": {
+      "fingers": "index/middle",
+      "link": "middle",
+      "sample": 2,
+      "required_mm": 53.68879373632457,
+      "achieved_mm": 16.70357727863533,
+      "squared_violation_mm2": 2603.4770789582617
+    },
+    "last_cloud_distance_mm": [
+      77995.64930716965,
+      17558.645850763223,
+      48374.87897763245,
+      61814.055312955716
+    ],
+    "checkpoint_sha256": "9dccf12b7babc0ea8f207723fd82b912f890d37e4833344c428757d5af6fcf7b"
+  },
+  {
+    "object": "mustard",
+    "physics_end_s": 104.972,
+    "reason": "source_retry_limit",
+    "decision": 104,
+    "plan_sha256": "cf85056315fc094cfefa44f4a49b9001cbd0fb6aaf9ea98b09ae17cc0f4c2a83",
+    "longest_previous_failed_streak": 1,
+    "attempts": 39,
+    "status_counts": {
+      "MaxFunctionEvaluations=10000": 2,
+      "Inequality constraints incompatible": 8,
+      "Positive directional derivative for linesearch": 4,
+      "More than 3*n iterations in LSQ subproblem": 25
+    },
+    "first_attempt_distinct_targets": 4,
+    "last_attempt_distinct_targets": 1,
+    "attempts_with_overlapping_targets": 6,
+    "distinct_targets_by_attempt": [
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      3,
+      3,
+      4,
+      4,
+      3,
+      4,
+      2,
+      3,
+      1
+    ],
+    "last_projection_equal_minima_per_finger": [
+      8180,
+      8180,
+      7832,
+      7396
+    ],
+    "available_surface_points": 8180,
+    "final_projected_targets_mm": [
+      [
+        67.33439862728119,
+        195.54780423641205,
+        1.8536000279709697
+      ],
+      [
+        67.33439862728119,
+        195.54780423641205,
+        1.8536000279709697
+      ],
+      [
+        67.33439862728119,
+        195.54780423641205,
+        1.8536000279709697
+      ],
+      [
+        67.33439862728119,
+        195.54780423641205,
+        1.8536000279709697
+      ]
+    ],
+    "last_target_span_mm": 0.0,
+    "final_request_distance_from_observation_mm": [
+      196.56392305138962,
+      84.02383913402073,
+      125.72595685572608,
+      53.97714941626152
+    ],
+    "retry39_virtual_step_mm": 4.329670021199687e+18,
+    "ulp_at_final_projection_mm": [
+      512.0,
+      512.0,
+      512.0,
+      512.0
+    ],
+    "numerically_stable_nearest_would_change_digits": 4,
+    "stable_distinct_nearest": 4,
+    "first_equality_max": 18167.79088907568,
+    "first_inequality_max": 2693.8522698198976,
+    "final_quaternion_equality": 0.008568141065655288,
+    "final_target_plus_slack_max_mm": 130.41809474546224,
+    "final_orientation_inequalities": [
+      -0.014551559298869532,
+      -0.3174228778756513,
+      -3.2862601528904634e-14
+    ],
+    "positive_link_distance_constraints": 6,
+    "largest_link_clearance_shortfall": {
+      "fingers": "index/middle",
+      "link": "middle",
+      "sample": 1,
+      "required_mm": 53.68879373632457,
+      "achieved_mm": 24.576774666268385,
+      "squared_violation_mm2": 2278.4687198650727
+    },
+    "last_cloud_distance_mm": [
+      39.63169236476921,
+      4.560038098962419,
+      32.69390909138766,
+      11.652298691666324
+    ],
+    "checkpoint_sha256": "db300083f3c2861ed68f08db7db78dbd1ab92e53c27e6f49b4cc3bf7200b400f"
+  },
+  {
+    "object": "cracker",
+    "physics_end_s": 347.286,
+    "reason": "source_retry_limit",
+    "decision": 339,
+    "plan_sha256": "286028b7c61fedf6c8d206575550bbe4ea12df9d69389df1ff4c895e80af27f9",
+    "longest_previous_failed_streak": 6,
+    "attempts": 39,
+    "status_counts": {
+      "More than 3*n iterations in LSQ subproblem": 20,
+      "Positive directional derivative for linesearch": 17,
+      "MaxFunctionEvaluations=10000": 2
+    },
+    "first_attempt_distinct_targets": 4,
+    "last_attempt_distinct_targets": 1,
+    "attempts_with_overlapping_targets": 9,
+    "distinct_targets_by_attempt": [
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      3,
+      3,
+      3,
+      3,
+      4,
+      4,
+      3,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      3,
+      1,
+      2,
+      1
+    ],
+    "last_projection_equal_minima_per_finger": [
+      8162,
+      8162,
+      8162,
+      8162
+    ],
+    "available_surface_points": 8162,
+    "final_projected_targets_mm": [
+      [
+        -155.43518960475922,
+        -74.6878907084465,
+        1.66982039809227
+      ],
+      [
+        -155.43518960475922,
+        -74.6878907084465,
+        1.66982039809227
+      ],
+      [
+        -155.43518960475922,
+        -74.6878907084465,
+        1.66982039809227
+      ],
+      [
+        -155.43518960475922,
+        -74.6878907084465,
+        1.66982039809227
+      ]
+    ],
+    "last_target_span_mm": 0.0,
+    "final_request_distance_from_observation_mm": [
+      349.5489150634004,
+      329.89980580322805,
+      357.55698353986656,
+      393.94482188820945
+    ],
+    "retry39_virtual_step_mm": 4.329670021199687e+18,
+    "ulp_at_final_projection_mm": [
+      512.0,
+      512.0,
+      512.0,
+      512.0
+    ],
+    "numerically_stable_nearest_would_change_digits": 4,
+    "stable_distinct_nearest": 4,
+    "first_equality_max": 38.50722963538958,
+    "first_inequality_max": 1678.6140852428432,
+    "final_quaternion_equality": 0.032216544540483616,
+    "final_target_plus_slack_max_mm": 300.1677949250839,
+    "final_orientation_inequalities": [
+      -0.09642005031664824,
+      -0.27745601247784296,
+      -0.06382711293412513
+    ],
+    "positive_link_distance_constraints": 6,
+    "largest_link_clearance_shortfall": {
+      "fingers": "middle/ring",
+      "link": "middle",
+      "sample": 1,
+      "required_mm": 53.68879373632457,
+      "achieved_mm": 34.83692686282061,
+      "squared_violation_mm2": 1668.875099616092
+    },
+    "last_cloud_distance_mm": [
+      5.194100623164055,
+      11.845929641484856,
+      14.280641842794964,
+      30.210130425022957
+    ],
+    "checkpoint_sha256": "d44da888edc9b89890576097132797b84d4253f3aa07d58a33d2a9f907a1d5eb"
+  },
+  {
+    "object": "bleach",
+    "physics_end_s": 600.0,
+    "reason": "budget",
+    "decision": 582,
+    "plan_sha256": "99c5ec48c40ae7917e2d15992f8f3e70de48b630e801bfa8032c62ebb8b7fb7d",
+    "longest_previous_failed_streak": 33
+  },
+  {
+    "object": "coffee",
+    "physics_end_s": 188.564,
+    "reason": "source_retry_limit",
+    "decision": 185,
+    "plan_sha256": "c62662e6458db73f5d20e84db05441b3d9bfbe4838168daa09b18b055c81c082",
+    "longest_previous_failed_streak": 4,
+    "attempts": 39,
+    "status_counts": {
+      "More than 3*n iterations in LSQ subproblem": 3,
+      "Positive directional derivative for linesearch": 36
+    },
+    "first_attempt_distinct_targets": 4,
+    "last_attempt_distinct_targets": 2,
+    "attempts_with_overlapping_targets": 8,
+    "distinct_targets_by_attempt": [
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      3,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      3,
+      4,
+      3,
+      4,
+      4,
+      4,
+      4,
+      4,
+      3,
+      3,
+      3,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      3,
+      2
+    ],
+    "last_projection_equal_minima_per_finger": [
+      4985,
+      4985,
+      4985,
+      213
+    ],
+    "available_surface_points": 4985,
+    "final_projected_targets_mm": [
+      [
+        174.406498670578,
+        -17.131060361862183,
+        0.9964555501937866
+      ],
+      [
+        174.406498670578,
+        -17.131060361862183,
+        0.9964555501937866
+      ],
+      [
+        167.65731573104858,
+        -40.61451181769371,
+        256.70260190963745
+      ],
+      [
+        174.406498670578,
+        -17.131060361862183,
+        0.9964555501937866
+      ]
+    ],
+    "last_target_span_mm": 256.87089607160027,
+    "final_request_distance_from_observation_mm": [
+      330.6322985893131,
+      192.09260507801773,
+      286.87958606989264,
+      104.68460486006745
+    ],
+    "retry39_virtual_step_mm": 4.329670021199687e+18,
+    "ulp_at_final_projection_mm": [
+      512.0,
+      512.0,
+      512.0,
+      512.0
+    ],
+    "numerically_stable_nearest_would_change_digits": 4,
+    "stable_distinct_nearest": 4,
+    "first_equality_max": 42.099436125717084,
+    "first_inequality_max": 813.8126066144546,
+    "final_quaternion_equality": 0.0,
+    "final_target_plus_slack_max_mm": 301.9367547752173,
+    "final_orientation_inequalities": [
+      0.0004296010436505293,
+      -0.33339076,
+      -0.23687362106276744
+    ],
+    "positive_link_distance_constraints": 6,
+    "largest_link_clearance_shortfall": {
+      "fingers": "index/middle",
+      "link": "middle",
+      "sample": 0,
+      "required_mm": 53.68879373632457,
+      "achieved_mm": 45.482677650341344,
+      "squared_violation_mm2": 813.8126066167442
+    },
+    "last_cloud_distance_mm": [
+      33.046150097984075,
+      21.145522571471158,
+      20.360121875761465,
+      10.763562341919002
+    ],
+    "checkpoint_sha256": "66836db0a777c3886c7313bb2841d119140ca04f01413da4f12f34c3c12d3e9b"
+  }
+]

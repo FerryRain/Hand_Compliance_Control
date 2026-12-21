@@ -1,0 +1,67 @@
+{
+  "bleach": {
+    "fixtures.py": "ec3f8e4d105f8a465bb6b5e95ccf1b88c910c3d51595289bf877e7d80a087db5",
+    "control.py": "9db7851a53cc70fcc68243c5f367962a60ce9af2013ffe1341c47baaafb7f3d3",
+    "hand_quality.py": "d7e1f89852f00d578ae1a2a06c538707e2fa099413db29c30f6b16faed3f6842",
+    "solver.py": "379e56b1a715c2f4e3158799c6e779a933afcee56eb949f79ee7d201e82e68cf",
+    "acquisition.py": "daa9e9df039380ae9e59f2e7c55000339d145d8f9fbcda6b06dcd5c34942787d",
+    "run.py": "c4d77a756673ee05c7cb04cafc6f5e1b80032594cad0bf052d9ba0d232a75e9f",
+    "motion_clock.py": "df189a5f9a4e49eebcda72214f204c58f04cdf9b9ede20a71d629d5d46eefa5c",
+    "rotations.py": "9b78d43db9079880178cf6d20cdf00b9dc12fbcb45c9225667ca6679880b76a7",
+    "leap-quality.npz": "c1c103f32fef97e3ba1ecbad21c6b37319a51b08629c85dd0c951ce69cf4fc3f",
+    "bleach.mat": "aef862e6cc6cc9d0c97d9028f6d6e64604770f40da8485aebf2002a133ce02ea",
+    "leap.mat": "ad4d3ab89a567665e926eb0f0e4553b51ae1c8d024a57a64d665f7a3c69b3ff1"
+  },
+  "coffee": {
+    "fixtures.py": "ec3f8e4d105f8a465bb6b5e95ccf1b88c910c3d51595289bf877e7d80a087db5",
+    "control.py": "9db7851a53cc70fcc68243c5f367962a60ce9af2013ffe1341c47baaafb7f3d3",
+    "hand_quality.py": "d7e1f89852f00d578ae1a2a06c538707e2fa099413db29c30f6b16faed3f6842",
+    "solver.py": "379e56b1a715c2f4e3158799c6e779a933afcee56eb949f79ee7d201e82e68cf",
+    "acquisition.py": "daa9e9df039380ae9e59f2e7c55000339d145d8f9fbcda6b06dcd5c34942787d",
+    "run.py": "c4d77a756673ee05c7cb04cafc6f5e1b80032594cad0bf052d9ba0d232a75e9f",
+    "motion_clock.py": "df189a5f9a4e49eebcda72214f204c58f04cdf9b9ede20a71d629d5d46eefa5c",
+    "rotations.py": "9b78d43db9079880178cf6d20cdf00b9dc12fbcb45c9225667ca6679880b76a7",
+    "leap-quality.npz": "c1c103f32fef97e3ba1ecbad21c6b37319a51b08629c85dd0c951ce69cf4fc3f",
+    "coffee.mat": "7661811bf9cd568f856644aacffcb462151a656363458769a24af131d30e3b22",
+    "leap.mat": "ad4d3ab89a567665e926eb0f0e4553b51ae1c8d024a57a64d665f7a3c69b3ff1"
+  },
+  "cracker": {
+    "fixtures.py": "ec3f8e4d105f8a465bb6b5e95ccf1b88c910c3d51595289bf877e7d80a087db5",
+    "control.py": "9db7851a53cc70fcc68243c5f367962a60ce9af2013ffe1341c47baaafb7f3d3",
+    "hand_quality.py": "d7e1f89852f00d578ae1a2a06c538707e2fa099413db29c30f6b16faed3f6842",
+    "solver.py": "379e56b1a715c2f4e3158799c6e779a933afcee56eb949f79ee7d201e82e68cf",
+    "acquisition.py": "daa9e9df039380ae9e59f2e7c55000339d145d8f9fbcda6b06dcd5c34942787d",
+    "run.py": "c4d77a756673ee05c7cb04cafc6f5e1b80032594cad0bf052d9ba0d232a75e9f",
+    "motion_clock.py": "df189a5f9a4e49eebcda72214f204c58f04cdf9b9ede20a71d629d5d46eefa5c",
+    "rotations.py": "9b78d43db9079880178cf6d20cdf00b9dc12fbcb45c9225667ca6679880b76a7",
+    "leap-quality.npz": "c1c103f32fef97e3ba1ecbad21c6b37319a51b08629c85dd0c951ce69cf4fc3f",
+    "cracker.mat": "87a175d7c4505e6fda7ec4e10d8fc30d4310dfc61a3d0d28365ebfc8bbbb9943",
+    "leap.mat": "ad4d3ab89a567665e926eb0f0e4553b51ae1c8d024a57a64d665f7a3c69b3ff1"
+  },
+  "mustard": {
+    "fixtures.py": "ec3f8e4d105f8a465bb6b5e95ccf1b88c910c3d51595289bf877e7d80a087db5",
+    "control.py": "9db7851a53cc70fcc68243c5f367962a60ce9af2013ffe1341c47baaafb7f3d3",
+    "hand_quality.py": "d7e1f89852f00d578ae1a2a06c538707e2fa099413db29c30f6b16faed3f6842",
+    "solver.py": "379e56b1a715c2f4e3158799c6e779a933afcee56eb949f79ee7d201e82e68cf",
+    "acquisition.py": "daa9e9df039380ae9e59f2e7c55000339d145d8f9fbcda6b06dcd5c34942787d",
+    "run.py": "c4d77a756673ee05c7cb04cafc6f5e1b80032594cad0bf052d9ba0d232a75e9f",
+    "motion_clock.py": "df189a5f9a4e49eebcda72214f204c58f04cdf9b9ede20a71d629d5d46eefa5c",
+    "rotations.py": "9b78d43db9079880178cf6d20cdf00b9dc12fbcb45c9225667ca6679880b76a7",
+    "leap-quality.npz": "c1c103f32fef97e3ba1ecbad21c6b37319a51b08629c85dd0c951ce69cf4fc3f",
+    "mustard.mat": "30c734c9dd0daafa3622c0fffdc6828dc3c71ee684b2070546ea86600bc562af",
+    "leap.mat": "ad4d3ab89a567665e926eb0f0e4553b51ae1c8d024a57a64d665f7a3c69b3ff1"
+  },
+  "pear": {
+    "fixtures.py": "ec3f8e4d105f8a465bb6b5e95ccf1b88c910c3d51595289bf877e7d80a087db5",
+    "control.py": "9db7851a53cc70fcc68243c5f367962a60ce9af2013ffe1341c47baaafb7f3d3",
+    "hand_quality.py": "d7e1f89852f00d578ae1a2a06c538707e2fa099413db29c30f6b16faed3f6842",
+    "solver.py": "379e56b1a715c2f4e3158799c6e779a933afcee56eb949f79ee7d201e82e68cf",
+    "acquisition.py": "daa9e9df039380ae9e59f2e7c55000339d145d8f9fbcda6b06dcd5c34942787d",
+    "run.py": "c4d77a756673ee05c7cb04cafc6f5e1b80032594cad0bf052d9ba0d232a75e9f",
+    "motion_clock.py": "df189a5f9a4e49eebcda72214f204c58f04cdf9b9ede20a71d629d5d46eefa5c",
+    "rotations.py": "9b78d43db9079880178cf6d20cdf00b9dc12fbcb45c9225667ca6679880b76a7",
+    "leap-quality.npz": "c1c103f32fef97e3ba1ecbad21c6b37319a51b08629c85dd0c951ce69cf4fc3f",
+    "pear.mat": "5cf9bb8528e98867ebaf67f0be391b5f85c018f7d2518c53a99b61ce7efdd1a1",
+    "leap.mat": "ad4d3ab89a567665e926eb0f0e4553b51ae1c8d024a57a64d665f7a3c69b3ff1"
+  }
+}

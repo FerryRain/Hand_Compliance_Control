@@ -13,7 +13,7 @@ from .belly_bounded_step import bounded_belly_step
 from .fingertip_continuous import ContinuousJointPlanner, ContinuousTraversal
 from .fingertip_dp_compare import CONTROL_STEPS, LOOKAHEAD_STEPS, TRACK_PHASES, control_pacer, policy_observation
 from .fingertip_hand import DT
-from .fingertip_plan import Posture
+from .fingertip_plan import JointPatchPlanner, Posture
 from .fingertip_traversal import Traversal, latency_ms, write_json
 from .physics import rotation
 
@@ -108,7 +108,8 @@ class FixedWristIK(ContinuousJointPlanner):
 
 def run_online_trial(branch, output, wrist_file, seed, *, seconds, paced):
     budget = seconds or 9000.
-    run = Traversal(output, budget, collect_contacts=True)
+    passive = branch == 'fixed-passive-mcc'
+    run = Traversal(output, budget, planner_type=None if passive else JointPatchPlanner, collect_contacts=True)
     h, d = run.h, run.data
     model = h.model
     wrist_generation_s = 0.
@@ -145,6 +146,12 @@ def run_online_trial(branch, output, wrist_file, seed, *, seconds, paced):
         manifest['controller']['dp_inference'] = True
         manifest['wrist_feature_horizon_s'] = LOOKAHEAD_STEPS * DT
         run.planner = None
+    elif passive:
+        nominal = d.qpos[h.q].copy()
+        manifest['planning_variables'] = 0
+        manifest['planning'] = dict(mode='none')
+        manifest['controller']['nominal_finger_source'] = 'constant_initial_measured_joint_angles'
+        manifest['video_label'] = 'Passive MCC (fixed nominal grasp)'
     else:
         run.planner = FixedWristIK(h, run.graph)
         manifest['planning_variables'] = 16
@@ -162,9 +169,9 @@ def run_online_trial(branch, output, wrist_file, seed, *, seconds, paced):
                 wait(started + i * DT)
                 outward = rotation(wrist[3:]).apply(-h.inward_in_palm)
                 normals = np.broadcast_to(outward, (4, 3))
-            if controller is None:
+            if run.planner is not None:
                 nominal = run.planner.command(i, d, touch, palm)
-            elif control_tick:
+            elif controller is not None and control_tick:
                 future = palm[min(i + LOOKAHEAD_STEPS - 1, len(palm) - 1)]
                 nominal = controller.command(i // CONTROL_STEPS, policy_observation(h, d, future))
             ctrl = run.feedback.command(h, d, nominal, normals, touch, str(phase) in TRACK_PHASES)
@@ -191,8 +198,10 @@ def run_online_trial(branch, output, wrist_file, seed, *, seconds, paced):
         **run.metrics.summary())
     if controller is not None:
         summary['control_timing'] = controller.report(output)
-    else:
+    elif run.planner is not None:
         summary['control_timing'] = dict(fixed_wrist_ik=latency_ms(run.planner.timing))
+    else:
+        summary['control_timing'] = dict(nominal_finger_planning=latency_ms([]))
     write_json(output / 'summary.json', summary)
     extra = dict(wrist_sha256=wrist_hash, wrist_generation_s=wrist_generation_s)
     if paced:

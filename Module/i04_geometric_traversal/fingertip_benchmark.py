@@ -17,7 +17,8 @@ from .fingertip_hand import DT, SURFACE
 from .fingertip_traversal import surface_graph, write_json
 
 
-BRANCHES = ('full-mcc', 'full-dp', 'fixed-mcc', 'fixed-dp')
+DEFAULT_BRANCHES = ('full-mcc', 'full-dp', 'fixed-mcc', 'fixed-dp')
+BRANCHES = (*DEFAULT_BRANCHES, 'fixed-passive-mcc')
 QUALITY = {'coverage_10mm': .70, 'coverage_25mm': .95, 'fscore_5mm': .40}
 
 
@@ -271,7 +272,7 @@ def main():
     single.add_argument('--output', type=Path, required=True)
     batch = actions.add_parser('suite')
     batch.add_argument('--root', type=Path, required=True)
-    batch.add_argument('--branches', nargs='+', choices=BRANCHES, default=list(BRANCHES))
+    batch.add_argument('--branches', nargs='+', choices=BRANCHES, default=list(DEFAULT_BRANCHES))
     batch.add_argument('--repeats', type=int, default=2)
     batch.add_argument('--repeat-start', type=int, default=0)
     batch.add_argument('--cpu-ids', nargs='+', type=int, help='Optional isolated CPU affinity for trials')

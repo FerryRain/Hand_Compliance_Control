@@ -1,5 +1,7 @@
 # LEAP Hand 触觉探索实验
 
+[**SWIFT 论文实验与复现指南**](data/swift/) · [论文实验数据下载](https://github.com/FerryRain/Hand_Compliance_Control/releases/tag/swift-paper-v1) · [I01 和 I04 代码入口](data/swift/README.md#i01-与-i04-的关系)
+
 **PARK 是本仓库主动触觉探索的定稿实现。** 在五个物体的 600 秒配对仿真中，平均实触覆盖率为 96.68%，平均重建 F@5 为 96.58%。历史对照为 PalmReach-6 和 AUDE。[主方法与复现](PARK/README.md) · [实验数据索引](PARK/experiments.md) · [Hugging Face 数据](https://huggingface.co/datasets/FerryZh/full-hand-active/tree/main/park) · [Stanford Bunny 使用说明](PARK/bunny/README.md)
 
 实验以灵巧手触觉实验档案为准。站点收录五种物体的 Finger Policy 闭环结果、三种 DP 策略消融、腕部贴合实验 `i01-a` 和 `i01-b`、历史 I04-A/B 回放，以及 Active 主动探索实验。[灵巧手触觉实验档案](https://tactile-hand-experiment-atlas.spunky-brook-2549.chatgpt.site)

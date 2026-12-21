@@ -1,0 +1,237 @@
+{
+  "schema": 1,
+  "observations": [
+    {
+      "object": "coffee",
+      "method": "PARK",
+      "fixture_seed": 20261122,
+      "motion_budget_s": 600,
+      "last_observed_s": 600.0,
+      "physics_end_s": 600.0,
+      "end_reason": "budget",
+      "native_frames": 60001,
+      "final_cumulative_info_nat": 5488.870135622464,
+      "new_cells": 7474,
+      "trace_file": "outputs/PARK/trials/600s/coffee/seed-20261122/native/trace.npz",
+      "trace_sha256": "a3284b75f5bf6f85fbd2fd2996a5a3da3f80989bf75b5edff9c2fe890e2e8b18",
+      "initial_state_sha256": "294f54894e6a705929199b465f4e5be756b93e0af135c62caf63e48d48cfdd05"
+    },
+    {
+      "object": "coffee",
+      "method": "AUDE",
+      "fixture_seed": 20261122,
+      "motion_budget_s": 600,
+      "last_observed_s": 188.56,
+      "physics_end_s": 188.564,
+      "end_reason": "source_retry_limit",
+      "native_frames": 18857,
+      "final_cumulative_info_nat": 755.6543450599193,
+      "new_cells": 642,
+      "trace_file": "outputs/aude-leap-motion-clock/runs/600s/coffee/trace.npz",
+      "trace_sha256": "b796d6eaabe721e441ffb268c19f41889723caed6c3af2d5c4d30a4faea1911c",
+      "initial_state_sha256": "294f54894e6a705929199b465f4e5be756b93e0af135c62caf63e48d48cfdd05"
+    },
+    {
+      "object": "cracker",
+      "method": "PARK",
+      "fixture_seed": 20261122,
+      "motion_budget_s": 600,
+      "last_observed_s": 600.0,
+      "physics_end_s": 600.0,
+      "end_reason": "budget",
+      "native_frames": 60001,
+      "final_cumulative_info_nat": 4512.296540839526,
+      "new_cells": 6000,
+      "trace_file": "outputs/PARK/trials/600s/cracker/seed-20261122/native/trace.npz",
+      "trace_sha256": "4cb7c1ee595d7540bc8dbb31a9487898f426998c344217d2d21f191205f30d8a",
+      "initial_state_sha256": "8bea6b3c195971ea964060b8c85626058fddd1983d35ef137c507454de5ff072"
+    },
+    {
+      "object": "cracker",
+      "method": "AUDE",
+      "fixture_seed": 20261122,
+      "motion_budget_s": 600,
+      "last_observed_s": 347.28,
+      "physics_end_s": 347.286,
+      "end_reason": "source_retry_limit",
+      "native_frames": 34729,
+      "final_cumulative_info_nat": 1387.2228036499787,
+      "new_cells": 1421,
+      "trace_file": "outputs/aude-leap-motion-clock/runs/600s/cracker/trace.npz",
+      "trace_sha256": "104f4d491aee97ea3029f8317507ada875b1c031a2dd49db13f70597c852acca",
+      "initial_state_sha256": "8bea6b3c195971ea964060b8c85626058fddd1983d35ef137c507454de5ff072"
+    },
+    {
+      "object": "mustard",
+      "method": "PARK",
+      "fixture_seed": 20261122,
+      "motion_budget_s": 600,
+      "last_observed_s": 600.0,
+      "physics_end_s": 600.0,
+      "end_reason": "budget",
+      "native_frames": 60001,
+      "final_cumulative_info_nat": 5476.142529417236,
+      "new_cells": 7612,
+      "trace_file": "outputs/PARK/trials/600s/mustard/seed-20261122/native/trace.npz",
+      "trace_sha256": "c3170a13f6cd888b1c5b5306455acaa6168bf257b838e674da2448fa773ac6d8",
+      "initial_state_sha256": "87db906ec5c80f333a3941200be37e459f2ab1f3f90a2d1e500267176f6b48d9"
+    },
+    {
+      "object": "mustard",
+      "method": "AUDE",
+      "fixture_seed": 20261122,
+      "motion_budget_s": 600,
+      "last_observed_s": 104.97,
+      "physics_end_s": 104.972,
+      "end_reason": "source_retry_limit",
+      "native_frames": 10498,
+      "final_cumulative_info_nat": 535.09696835042,
+      "new_cells": 488,
+      "trace_file": "outputs/aude-leap-motion-clock/runs/600s/mustard/trace.npz",
+      "trace_sha256": "f6499c22152a0bb06f3d90aa0380117e385bf4dc4281ab2dc00d3914c169a476",
+      "initial_state_sha256": "87db906ec5c80f333a3941200be37e459f2ab1f3f90a2d1e500267176f6b48d9"
+    },
+    {
+      "object": "bleach",
+      "method": "PARK",
+      "fixture_seed": 20261122,
+      "motion_budget_s": 600,
+      "last_observed_s": 600.0,
+      "physics_end_s": 600.0,
+      "end_reason": "budget",
+      "native_frames": 60001,
+      "final_cumulative_info_nat": 4548.52494987249,
+      "new_cells": 6244,
+      "trace_file": "outputs/PARK/trials/600s/bleach/seed-20261122/native/trace.npz",
+      "trace_sha256": "604835581c4d9a99dcfd40dbeae776202b309f5af4be7f294196f3e67e750f57",
+      "initial_state_sha256": "86cedb4fa03673ef9b50efea884656d4d3e53f967a18445f89f6f400b1d07b82"
+    },
+    {
+      "object": "bleach",
+      "method": "AUDE",
+      "fixture_seed": 20261122,
+      "motion_budget_s": 600,
+      "last_observed_s": 600.0,
+      "physics_end_s": 600.0,
+      "end_reason": "budget",
+      "native_frames": 60001,
+      "final_cumulative_info_nat": 1742.0182328995472,
+      "new_cells": 1874,
+      "trace_file": "outputs/aude-leap-motion-clock/runs/600s/bleach/trace.npz",
+      "trace_sha256": "7f860c613a9083e7813ff01e9ece42b13c9ad6299d7f6edcbdaa8cf4968e5b1b",
+      "initial_state_sha256": "86cedb4fa03673ef9b50efea884656d4d3e53f967a18445f89f6f400b1d07b82"
+    },
+    {
+      "object": "pear",
+      "method": "PARK",
+      "fixture_seed": 20261120,
+      "motion_budget_s": 600,
+      "last_observed_s": 600.0,
+      "physics_end_s": 600.0,
+      "end_reason": "budget",
+      "native_frames": 60001,
+      "final_cumulative_info_nat": 4676.875176873304,
+      "new_cells": 6960,
+      "trace_file": "outputs/PARK/trials/600s/pear/seed-20261120/native/trace.npz",
+      "trace_sha256": "2fdb8bce07145adb271d5311c03468d40f890b805c61aa6eea7d66a0e8a61da0",
+      "initial_state_sha256": "fc4b9d688ad306c1565fcf369cbea3b37f8e1073d36fb9f4906936b0829ba881"
+    },
+    {
+      "object": "pear",
+      "method": "AUDE",
+      "fixture_seed": 20261120,
+      "motion_budget_s": 600,
+      "last_observed_s": 40.98,
+      "physics_end_s": 40.984,
+      "end_reason": "source_retry_limit",
+      "native_frames": 4099,
+      "final_cumulative_info_nat": 104.84799498808746,
+      "new_cells": 88,
+      "trace_file": "outputs/aude-leap-motion-clock/runs/600s/pear/trace.npz",
+      "trace_sha256": "4bd80b6f483390677ed977db4abcf5fd3d6e21db3774e1315374dda65c8ec5cf",
+      "initial_state_sha256": "fc4b9d688ad306c1565fcf369cbea3b37f8e1073d36fb9f4906936b0829ba881"
+    }
+  ],
+  "validation": [
+    {
+      "series": "coffee_PARK",
+      "archived_plot_points": 601,
+      "max_abs_nat_difference": 0.0
+    },
+    {
+      "series": "coffee_AUDE",
+      "archived_plot_points": 190,
+      "max_abs_nat_difference": 0.0
+    },
+    {
+      "series": "cracker_PARK",
+      "archived_plot_points": 601,
+      "max_abs_nat_difference": 0.0
+    },
+    {
+      "series": "cracker_AUDE",
+      "archived_plot_points": 349,
+      "max_abs_nat_difference": 0.0
+    },
+    {
+      "series": "mustard_PARK",
+      "archived_plot_points": 601,
+      "max_abs_nat_difference": 0.0
+    },
+    {
+      "series": "mustard_AUDE",
+      "archived_plot_points": 106,
+      "max_abs_nat_difference": 0.0
+    },
+    {
+      "series": "bleach_PARK",
+      "archived_plot_points": 601,
+      "max_abs_nat_difference": 0.0
+    },
+    {
+      "series": "bleach_AUDE",
+      "archived_plot_points": 601,
+      "max_abs_nat_difference": 0.0
+    },
+    {
+      "series": "pear_PARK",
+      "archived_plot_points": 601,
+      "max_abs_nat_difference": 0.0
+    },
+    {
+      "series": "pear_AUDE",
+      "archived_plot_points": 42,
+      "max_abs_nat_difference": 0.0
+    }
+  ],
+  "metric": {
+    "type": "cumulative tactile information gain",
+    "unit": "nat",
+    "frequency_hz": 100,
+    "initial_conditioned_cells": 4,
+    "voxel_edge_mm": 4.5,
+    "kernel": "Matérn 3/2",
+    "length_mm": 25.0,
+    "signal_variance": 1,
+    "noise_variance": 0.008,
+    "finger_force_min_n": 0.2,
+    "regional_load_strict_upper_n": 8.0
+  },
+  "five_objects": [
+    "coffee",
+    "cracker",
+    "mustard",
+    "bleach",
+    "pear"
+  ],
+  "source_files": {
+    "outputs/aude-leap-motion-clock/paper/paper-data.json": "063ea557c47de5d61e812bf2208892faddff8890499e674dd8235caba11b9b6f",
+    "PARK/information_assets.py": "565b58d17d84066649ddce1c46f785dd2ba342e5dbda63e5a98e1ba9aef69d4a",
+    "Module/wrist_active/information_score.py": "84489477dfcf814018ef050eae5db79e9bf15e3a25b386617fbd6246ce842523"
+  },
+  "source_datasets": {
+    "five_objects": "https://huggingface.co/datasets/FerryZh/full-hand-active/tree/ade8a740fa91468c2ccbc3e55d922a0787de0149/park/comparison/aude-motion-clock"
+  },
+  "curves_sha256": "164c6966f1e65e7e2cfe6af0771deee2b74866c4c39e729a91bae3d1116863c4",
+  "original_site_sha256": "a2628cdbc4e4cb2e7dccf5a8a2811c759f1cf33e531c10c227ee8b7cbbbb4d50"
+}
